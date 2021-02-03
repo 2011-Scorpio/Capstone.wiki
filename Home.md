@@ -1,6 +1,6 @@
 ### MVP
 To have a music playlist application that will recommend songs to you using machine learning and initial mood and genre preferences. 
-The app will present song clips and the user can either swipe the song into their playlist or swipe left to move on.
+The user can add songs to a playlist or skip to the next.
 
 ### Base Goals
 * Home page that has 'explore' button and brief explanation
